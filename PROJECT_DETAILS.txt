@@ -1,0 +1,5 @@
+Project: Machine Learning-Based Phishing URL Detection
+Kaggle source: https://www.kaggle.com/datasets/taruntiwarihp/phishing-site-urls
+Approach: lexical + structural URL feature extraction; no website fetching, DNS, WHOIS, or HTML analysis.
+Models: Logistic Regression, Decision Tree, Random Forest.
+Evaluation: Accuracy, Precision, Recall, F1-score, ROC-AUC, confusion matrix.

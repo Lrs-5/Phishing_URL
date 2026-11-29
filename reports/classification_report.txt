@@ -1,0 +1,10 @@
+Best model by F1-score: Random Forest
+
+              precision    recall  f1-score   support
+
+  Legitimate       0.96      0.94      0.95     78579
+    Phishing       0.80      0.86      0.83     22859
+
+    accuracy                           0.92    101438
+   macro avg       0.88      0.90      0.89    101438
+weighted avg       0.92      0.92      0.92    101438
