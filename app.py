@@ -8,7 +8,81 @@ ROOT = Path(__file__).resolve().parent
 MODEL_PATH = ROOT / "models" / "phishing_detector.joblib"
 
 st.set_page_config(page_title="PhishGuard | URL Detection", page_icon="🛡️", layout="wide")
-st.markdown("<style>.main{background:#f7f9fc}.stApp{background:#f7f9fc} .block-container{padding-top:2rem} .hero{padding:1.5rem 1.8rem;border-radius:18px;background:linear-gradient(120deg,#10213b,#174c70);color:white} .hero h1{color:white;margin:0} .hero p{color:#d9e8f5;margin:.4rem 0 0}</style>", unsafe_allow_html=True)
+
+st.markdown("""
+<style>
+/* Main application background */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: #f7f9fc;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+}
+
+/* Fix default text visibility */
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp li,
+.stApp .stMarkdown,
+.stApp [data-testid="stMetricLabel"],
+.stApp [data-testid="stMetricValue"],
+.stApp [data-testid="stCaptionContainer"] {
+    color: #202124;
+}
+
+/* Headings */
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    color: #172033;
+}
+
+/* Hero section */
+.hero {
+    padding: 1.5rem 1.8rem;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #10213b, #174c70);
+    color: white;
+}
+
+.hero h1 {
+    color: white !important;
+    margin: 0;
+}
+
+.hero p {
+    color: #d9e8f5 !important;
+    margin: .4rem 0 0;
+}
+
+/* Input text */
+.stTextInput input {
+    color: #202124 !important;
+    background-color: white !important;
+}
+
+/* Button */
+.stButton button {
+    color: white !important;
+    font-weight: 600;
+}
+
+/* Warning and result messages */
+[data-testid="stAlert"] p {
+    color: inherit;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    color: #202124;
+}
+</style>
+""", unsafe_allow_html=True)
+
 st.markdown('<div class="hero"><h1>🛡️ PhishGuard</h1><p>Machine Learning-Based Phishing URL Detection · URL-only lexical analysis</p></div>', unsafe_allow_html=True)
 st.write("")
 
